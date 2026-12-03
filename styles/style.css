@@ -10,13 +10,49 @@
 
 */
 
+
 .page {
-  font-family: var(--main-font);
+  font-family: var(--font-inter);
   font-variation-settings: 'wght' var(--card-text-weight);
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  padding-block-start: var(--page-top-offset);
 
   background-image: var(--page-bg);
   background-size: cover;
   background-attachment: fixed;
+}
+
+.block {
+  inline-size: var(--block-width);
+  margin-inline: auto;
+}
+
+.header {
+  display: grid;
+  place-content: center;
+  block-size: var(--header-height);
+  background-color: #fff;
+  border: 2px solid #000;
+}
+
+.logo-group {
+  display: grid;
+  justify-items: center;
+  gap: var(--header-gap);
+  text-align: center;
+}
+
+.header__logo {
+  font-family: var(--font-press-start-2p);
+  font-weight: 400;
+  font-size: var(--header-logo-size);
+  line-height: 1;
+}
+
+.header__title {
+  font-family: var(--font-press-start-2p);
+  font-size: var(--header-title-size);
+  line-height: 1;
+  text-transform: uppercase;
 }

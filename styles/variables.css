@@ -2,27 +2,23 @@
 
 :root {
   /* шрифты */
-  --main-font: 'Inter', sans-serif;
-  --accent-font: 'PressStart2P', monospace;
+  --font-inter: 'Inter', sans-serif;
+  --font-press-start-2p: 'PressStart2P', monospace;
 
   --card-text-weight: 400;
-  -card-title-weight: 785;
+  --card-title-weight: 785;
 
-  /* фон  */
+  /* фон */
   --page-bg:
-    repeating-linear-gradient(
-      to right,
-      #d3d3d3 0 2px,
-      transparent 2px 4px
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      #d3d3d3 0 2px,
-      transparent 2px 4px
-    ),
-    linear-gradient(
-      to bottom,
-      #e7e7e7 0.01%,
-      #1a1a1a
-    );
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+
+  /* блок и шапка */
+  --block-width: clamp(320px, 100%, 700px);
+  --header-height: clamp(327px, 279.7px + 12.6vw, 368px);
+  --header-logo-size: clamp(46px, 25.2px + 5.54vw, 64px);
+  --header-title-size: clamp(14px, 4.8px + 2.46vw, 22px);
+  --header-gap: clamp(12px, 5.5px + 1.7vw, 18px);
+  --page-top-offset: 100px;
 }
