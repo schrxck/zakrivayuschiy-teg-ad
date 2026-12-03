@@ -11,6 +11,8 @@
 */
 
 .page {
+  font-family: var(--main-font);
+  font-variation-settings: 'wght' var(--card-text-weight);
   min-inline-size: 320px;
   min-block-size: 100dvb;
 }
