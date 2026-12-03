@@ -31,4 +31,4 @@ jobs:
       - name: Tests
         uses: ./.github/actions/test-project-action
         with:
-          project: 'zakrivayuschiy-teg-ad'
+          project: 'zakrivayuschiy-teg-f'
