@@ -13,9 +13,12 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Check if the repository is private
-        run: exit 1
-        if: ${{github.event.repository.private}}
+      - - name: Check if the repository is private
+        if: ${{ github.event.repository.private }}
+        run: |
+          echo "repo: ${{ github.event.repository.full_name }}"
+          echo "private: ${{ github.event.repository.private }}"
+          exit 1
       - name: Load SourceCraft test action
         shell: bash
         env:
