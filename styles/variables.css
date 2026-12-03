@@ -21,4 +21,18 @@
   --header-title-size: clamp(14px, 4.8px + 2.46vw, 22px);
   --header-gap: clamp(12px, 5.5px + 1.7vw, 18px);
   --page-top-offset: 100px;
+  --block-gap: 100px;
+  --cards-gap: 50px;
+
+  /* карточка */
+  --card-title-size: 20px;
+  --card-text-size: 16px;
+  --card-padding: 12px;
+  --card-title-padding: 2px 8px;
+
+  /* лейбл на карточке */
+  --label-stroke-color: #fff;
+  --label-opacity: 0.5;
+  --label-font-size: 14px;
+  --label-offset: 20px;
 }

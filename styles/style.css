@@ -10,7 +10,6 @@
 
 */
 
-
 .page {
   font-family: var(--font-inter);
   font-variation-settings: 'wght' var(--card-text-weight);
@@ -55,4 +54,111 @@
   font-size: var(--header-title-size);
   line-height: 1;
   text-transform: uppercase;
+}
+
+main {
+  display: grid;
+  justify-items: center;
+  gap: var(--cards-gap);
+  margin-block: var(--block-gap);
+}
+
+/* карточка */
+.card {
+  background-color: #fff;
+  border: 2px solid #000;
+}
+
+.card__title {
+  padding: var(--card-title-padding);
+  border-block-end: 2px solid #000;
+  font-size: var(--card-title-size);
+  font-variation-settings: 'wght' var(--card-title-weight);
+  line-height: 1.25;
+}
+
+.card__image-wrapper {
+  position: relative;
+  isolation: isolate;
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.card__label {
+  position: absolute;
+  inset-block-start: var(--label-offset);
+  inset-inline-end: var(--label-offset);
+  font-family: var(--font-press-start-2p);
+  font-size: var(--label-font-size);
+  line-height: 1;
+  color: transparent;
+  opacity: var(--label-opacity);
+  mix-blend-mode: hard-light;
+  pointer-events: none;
+
+  /* фоллбэк обводки для браузеров без -webkit-text-stroke */
+  text-shadow:
+    1px 0 var(--label-stroke-color),
+    -1px 0 var(--label-stroke-color),
+    0 1px var(--label-stroke-color),
+    0 -1px var(--label-stroke-color);
+}
+
+@supports (-webkit-text-stroke: 1px #fff) {
+  .card__label {
+    -webkit-text-stroke: 1px var(--label-stroke-color);
+    text-shadow: none;
+  }
+}
+
+.card__content {
+  display: grid;
+  gap: var(--card-padding);
+  padding: var(--card-padding);
+  font-size: var(--card-text-size);
+  line-height: 1.4;
+}
+
+.card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* кнопки */
+.button {
+  padding: 8px 16px;
+  background-color: #fff;
+  border: 2px solid #000;
+  font-family: var(--font-press-start-2p);
+  cursor: pointer;
+}
+
+.card__icon-button {
+  display: grid;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.like-icon {
+  inline-size: 27px;
+  block-size: 24px;
+}
+
+.button__icon {
+  inline-size: 24px;
+  block-size: 24px;
+}
+
+.save-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
