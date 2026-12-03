@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - - name: Check if the repository is private
+      - name: Check if the repository is private
         if: ${{ github.event.repository.private }}
         run: |
           echo "repo: ${{ github.event.repository.full_name }}"
