@@ -1,6 +1,10 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
 
 :root {
+  /* цвета */
+  --accent-color: #000;
+  --button-text-color: #fff;
+
   /* шрифты */
   --font-inter: 'Inter', sans-serif;
   --font-press-start-2p: 'PressStart2P', monospace;
@@ -35,4 +39,20 @@
   --label-opacity: 0.5;
   --label-font-size: 14px;
   --label-offset: 20px;
+
+  /* модальное окно */
+  --backdrop-color: rgba(0, 0, 0, 0.75);
+  --dialog-width: min(calc(100vw - 32px), 357px);
+  --dialog-padding: 30px;
+  --dialog-row-gap: 30px;
+  --dialog-column-gap: 20px;
+  --dialog-text-size: 14px;
+}
+
+@media (width <= 375px) {
+  :root {
+    /* модальное окно на мобильном */
+    --dialog-width: calc(100vw - 34px);
+    --dialog-padding: 30px 40px;
+  }
 }

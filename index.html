@@ -24,7 +24,7 @@
       <article class="card block">
         <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-1.jpg" alt="Пиксельный фургон на закате" />
+          <img class="card__image card__image--interest" src="./images/card-1.jpg" alt="Пиксельный фургон на закате" />
           <span class="card__label" aria-hidden="true">Интерес</span>
         </div>
         <div class="card__content">
@@ -67,7 +67,7 @@
       <article class="card block">
         <h2 class="card__title">1 спринт: Я — чистый лист</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-2.jpg" alt="кот с ноутбуком на кровати" />
+          <img class="card__image card__image--curiosity" src="./images/card-2.jpg" alt="кот с ноутбуком на кровати" />
           <span class="card__label" aria-hidden="true">Любопытство</span>
         </div>
         <div class="card__content">
@@ -110,7 +110,7 @@
       <article class="card block">
         <h2 class="card__title">1 спринт: А если не получится?</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-3.jpg" alt="одуванчик" />
+          <img class="card__image card__image--calm" src="./images/card-3.jpg" alt="одуванчик" />
           <span class="card__label" aria-hidden="true">Спокойствие</span>
         </div>
         <div class="card__content">
@@ -153,7 +153,7 @@
       <article class="card block">
         <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-4.jpg" alt="Замок Нойшванштайн" />
+          <img class="card__image card__image--involvement" src="./images/card-4.jpg" alt="Замок Нойшванштайн" />
           <span class="card__label" aria-hidden="true">Вовлечённость</span>
         </div>
         <div class="card__content">
@@ -196,7 +196,7 @@
       <article class="card block">
         <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-5.jpg" alt="поле на закате" />
+          <img class="card__image card__image--independence" src="./images/card-5.jpg" alt="поле на закате" />
           <span class="card__label" aria-hidden="true">Самостоятельность</span>
         </div>
         <div class="card__content">
@@ -239,7 +239,7 @@
       <article class="card block">
         <h2 class="card__title">3 спринт: Обходные стратегии</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-6.jpg" alt="настольная лампа светит" />
+          <img class="card__image card__image--focus" src="./images/card-6.jpg" alt="настольная лампа светит" />
           <span class="card__label" aria-hidden="true">Сосредоточенность</span>
         </div>
         <div class="card__content">
@@ -282,7 +282,7 @@
       <article class="card block">
         <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-7.jpg" alt="капля воды падает в полную кружку воды" />
+          <img class="card__image card__image--discouragement" src="./images/card-7.jpg" alt="капля воды падает в полную кружку воды" />
           <span class="card__label" aria-hidden="true">Упадок сил</span>
         </div>
         <div class="card__content">
@@ -325,7 +325,7 @@
       <article class="card block">
         <h2 class="card__title">«Сейчас я здесь»</h2>
         <div class="card__image-wrapper">
-          <img class="card__image" src="./images/card-8.jpg" alt="звёздное небо и молния" />
+          <img class="card__image card__image--fatigue" src="./images/card-8.jpg" alt="звёздное небо и молния" />
           <span class="card__label" aria-hidden="true">Усталость</span>
         </div>
         <div class="card__content">
@@ -372,6 +372,18 @@
         <span class="button__text">Сохранить на память</span>
       </button>
     </main>
+    <dialog class="dialog" aria-labelledby="dialog-text">
+      <svg class="dialog__icon" width="39" height="39" aria-hidden="true">
+        <use href="./svg/sprite.svg#icon-floppy"></use>
+      </svg>
+      <p class="dialog__text" id="dialog-text">Вставьте дискету, чтобы продолжить</p>
+      <form class="dialog__form" method="dialog">
+        <button class="button dialog__button" type="submit">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
