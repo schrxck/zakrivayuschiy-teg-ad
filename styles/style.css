@@ -228,10 +228,13 @@ main {
 }
 
 .like-icon {
-  inline-size: 39px;
-  block-size: 36px;
-  overflow: visible;
-  transform: translateY(-4px);
+  inline-size: 27px;
+  block-size: 24px;
+}
+
+.like-icon .heart {
+  transform-box: fill-box;
+  transform-origin: center;
 }
 
 
@@ -249,12 +252,12 @@ main {
 
 
 .like-icon:hover .core {
-  fill: var(--animation-fill-color);
+  fill: var(--contour-color);
   transition: fill 0.3s linear 0s;
 }
 
 .like-icon:hover .main-body {
-  fill: var(--animation-fill-color);
+  fill: var(--contour-color);
   transition: fill 0.3s linear 0.05s;
 }
 
@@ -333,8 +336,8 @@ main {
 }
 
 .card__like-button {
-  inline-size: 118px;
-  block-size: 31px;
+  inline-size: 130px;
+  block-size: 38px;
   padding: 9px 17px;
   font-size: 10px;
   line-height: 1;
