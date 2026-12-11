@@ -4,6 +4,8 @@
   /* цвета */
   --accent-color: #000;
   --button-text-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #ff0000;
 
   /* шрифты */
   --font-inter: 'Inter', sans-serif;
